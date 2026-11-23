@@ -34,15 +34,21 @@ func _process(delta: float):
 	if queen == null or herd.is_empty():
 		return
 	var frame_stress_accumulated: float = 0.0
+	var stray_cow_count: int = 0
 
 	for cow in herd:
 		if cow == queen:
 			continue
+			
 		var dist = cow.global_position.distance_to(queen.global_position)
+		
 		if dist > max_queen_distance:
 			frame_stress_accumulated += stress_increase_rate * delta
 
 	if frame_stress_accumulated > 0.0:
-		stress.value += frame_stress_accumulated
+		current_stress_pool += frame_stress_accumulated
 	else:
-		stress.value -= stress_decrease_rate * delta
+		current_stress_pool -= stress_decrease_rate * delta
+		
+	current_stress_pool = clamp(current_stress_pool, 0.0, 100.0)
+	stress.value = current_stress_pool

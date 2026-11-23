@@ -6,7 +6,7 @@ var flee_distance: float = 100
 var queen: CharacterBody2D 
 var is_queen := false
 
-@export var max_queen_distance := 80.0
+@export var max_queen_distance := 50.0
 
 func _physics_process(delta: float) -> void:
 	velocity = Vector2.ZERO
@@ -32,4 +32,5 @@ func _physics_process(delta: float) -> void:
 			velocity = direction * speed
 			
 
+	# if collision with wall, move in opposite direction
 	move_and_slide()
