@@ -6,7 +6,7 @@ extends Control
 const game_over_trial_path = "res://scenes/game_over_trial.tscn"
 
 func _ready() -> void:
-	timer.wait_time = 1.0
+	timer.wait_time = 1
 	timer.one_shot = false
 	timer.timeout.connect(_on_timer_timeout)
 	
@@ -19,9 +19,9 @@ func _on_timer_timeout() -> void:
 		update_label()
 	else:
 		timer.stop()
-		get_tree().change_scene_to_file(game_over_trial_path)
+		get_tree().change_scene_to_file(game_over_trial_path) ## eventually to get results page
 		
 func update_label() -> void:
-	var minutes: int = time_left_seconds / 60
+	var minutes: int = int(time_left_seconds) / 60
 	var seconds: int = time_left_seconds % 60
 	label.text = "%02d:%02d" % [minutes, seconds]

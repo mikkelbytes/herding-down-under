@@ -1,7 +1,7 @@
 extends Marker2D
 
 @export var cow_scene: PackedScene
-@onready var herd_size: int = randf_range(3, 6)
+@onready var herd_size: int = randi_range(3, 6)
 @export var spawn_radius: float = 30.0
 
 func _ready() -> void:

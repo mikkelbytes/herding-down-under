@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://do5vf8mnybmv8"]
+
+[ext_resource type="Texture2D" uid="uid://bbagdw84xhqyh" path="res://assets/Player/stick.png" id="1_swaxu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_471b6"]
+size = Vector2(26, 49)
+
+[node name="Human" type="CharacterBody2D" unique_id=485141917]
+collision_layer = 2
+collision_mask = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1086156314]
+position = Vector2(0, -2.5)
+shape = SubResource("RectangleShape2D_471b6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1630802986]
+texture = ExtResource("1_swaxu")

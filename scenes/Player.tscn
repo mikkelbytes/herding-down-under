@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bshvar833a4u8"]
 
-[ext_resource type="Script" uid="uid://cotvthuvrj0ra" path="res://player.gd" id="1_bruh7"]
+[ext_resource type="Script" uid="uid://cotvthuvrj0ra" path="res://scripts/player.gd" id="1_bruh7"]
 [ext_resource type="Texture2D" uid="uid://5gberr8ns8qc" path="res://assets/Player/idle_E1.png" id="3_70d11"]
 [ext_resource type="Texture2D" uid="uid://1et7ujyjvhgs" path="res://assets/Player/idling_N1.png" id="3_khinc"]
 [ext_resource type="Texture2D" uid="uid://cm7t42nkdwov" path="res://assets/Player/idling_N2.png" id="4_bruh7"]

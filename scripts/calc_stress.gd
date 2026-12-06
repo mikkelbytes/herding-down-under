@@ -1,0 +1,40 @@
+extends Node
+
+@onready var stress: ProgressBar = $"."
+
+
+
+
+func calc_stress(delta: float):
+	
+	var current_stress_pool: float = 0.0
+	var stress_increase_rate: float = 5.0  
+	var stress_decrease_rate: float = 8.0
+	var max_queen_distance := 80.0
+
+	#increase stress at half-time	
+	#increase stress when dog barks
+	#increase stress when dog bites
+	
+	var queen = get_tree().get_first_node_in_group("queen_cow")
+	var herd = get_tree().get_nodes_in_group("herd")
+	
+	if queen == null or herd.is_empty():
+		return
+	var frame_stress_accumulated: float = 0.0
+
+	for cow in herd:
+		if cow == queen:
+			continue
+		var dist = cow.global_position.distance_to(queen.global_position)
+		
+		if dist > max_queen_distance:
+			frame_stress_accumulated += stress_increase_rate * delta
+
+	if frame_stress_accumulated > 0.0:
+		current_stress_pool += frame_stress_accumulated
+	else:
+		current_stress_pool -= stress_decrease_rate * delta
+		
+	current_stress_pool = clamp(current_stress_pool, 0.0, 100.0)
+	stress.value = current_stress_pool

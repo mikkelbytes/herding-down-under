@@ -13,11 +13,10 @@ config_version=5
 config/name="Herding Down Under a1"
 run/main_scene="uid://c1ihg5v71oke0"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
-
-[autoload]
-
-Global="*uid://bu5cpprt6060j"
+boot_splash/bg_color=Color(0.35586193, 0.16510168, 0.12628594, 1)
+boot_splash/show_image=false
+boot_splash/use_filter=false
+config/icon="uid://bvrkcrlhunld"
 
 [display]
 
@@ -30,7 +29,7 @@ window/size/window_width_override=1920
 window/size/window_height_override=1090
 window/stretch/mode="canvas_items"
 window/stretch/scale_mode="integer"
-mouse_cursor/custom_image="uid://cid6fy8dev27t"
+mouse_cursor/custom_image="uid://don0sjgjj27m2"
 
 [global_group]
 
