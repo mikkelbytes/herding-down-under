@@ -1,8 +1,8 @@
 extends Node2D
 @onready var cattle_spawner: Node2D = $CattleSpawner
 @onready var bg_music: AudioStreamPlayer2D = $BGMusic
-@onready var timer: Control = $HUDLayer/MarginContainer/VBoxContainer/TopBar/TimerNode
-@onready var stress: ProgressBar = $HUDLayer/MarginContainer/VBoxContainer/TopBar/Stress
+@onready var timer: Control = $HUD/Margin/VBox/TopBar/TimerNode
+@onready var stress: ProgressBar = $HUD/Margin/VBox/TopBar/Stress
 
 @export var level_scene: PackedScene
 @export var stress_increase_rate: float = 5.0  

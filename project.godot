@@ -26,8 +26,8 @@ window/size/viewport_height=360
 window/size/resizable=false
 window/size/borderless=true
 window/size/always_on_top=true
-window/size/window_width_override=1920
-window/size/window_height_override=1090
+window/size/window_width_override=1280
+window/size/window_height_override=920
 window/stretch/mode="canvas_items"
 window/stretch/scale_mode="integer"
 

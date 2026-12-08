@@ -59,8 +59,3 @@ animation = &"idling_E"
 position = Vector2(50, 52)
 shape = SubResource("RectangleShape2D_471b6")
 debug_color = Color(0.7391189, 0.29481116, 0.90175796, 0.41960785)
-
-[node name="DirectionalLight2D" type="DirectionalLight2D" parent="." unique_id=168093257]
-position = Vector2(61, -24)
-color = Color(0, 0, 0, 1)
-shadow_enabled = true

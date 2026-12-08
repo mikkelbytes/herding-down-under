@@ -25,6 +25,8 @@ func _physics_process(_delta: float) -> void:
 			var direction = global_position.direction_to(queen.global_position)
 			velocity = direction * speed
 			
+
+			
 	update_animation()
 	move_and_slide()
 
@@ -37,6 +39,9 @@ func get_direction(dir: Vector2) -> String:
 		
 	else:
 		return "S" if dir.y > 0.0 else "N"
+		
+		
+
 		
 func update_animation() -> void:
 	var facing_direction := get_direction(velocity)
